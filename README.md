@@ -168,10 +168,10 @@ Each edge router simultaneously executes **OSPF Process 1** for the internal LAN
 ## 👥 Project Team & Supervision
 
 ### 🎓 Project Team
-- **Team Member 1:** [JANA AHMED]
-- **Team Member 2:** [NOHA EMAD]
-- **Team Member 3:** [NADA KHALED]
-- **Team Member 4:** [HAIDY HANY]
+- **Team Member 1:** JANA AHMED
+- **Team Member 2:** NOHA EMAD
+- **Team Member 3:** NADA KHALED
+- **Team Member 4:** HAIDY HANY
 
 ### 👨‍🏫 Project Supervisor
 - **Prepared for / Supervised by:** Eng. Mohamed HelmY
